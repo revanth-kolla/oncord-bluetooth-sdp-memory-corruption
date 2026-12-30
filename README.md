@@ -282,4 +282,4 @@ The controlled 0x41 pattern appears in the fault address, demonstrating an inval
 
 The demonstrated impact is denial of service affecting the Bluetooth subsystem.
 
-**Confidentiality Notice**: This report is intended for the affected vendor and authorised vulnerability coordination parties. Cryptographic keys, pairing credentials and other sensitive protocol material are retained separately in the restricted research evidence archive and are not reproduced in this report.
+
