@@ -6,7 +6,6 @@ Product: ONCORD+ Automotive Infotainment System
 
 Report Date: 2026-12-28
 
-CVE-xxxx-xxxxxx
 
 CVSS:3.0/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H **7.3 (High)**
 
